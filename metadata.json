@@ -1,0 +1,6 @@
+{
+  "name": "Live Viewer",
+  "description": "Visualizador minimalista de transmissões públicas ao vivo do TikTok para celular e computador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
